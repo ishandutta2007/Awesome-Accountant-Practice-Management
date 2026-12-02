@@ -1,157 +1,121 @@
-# Awesome-Accountant-Practice-Management
+<p align="center">
+  <img src="assets/banner.svg" alt="Awesome Accountant Practice Management Banner" width="100%" />
+</p>
 
-# Awesome Accountant Practice Management [![Awesome](https://awesome.re)](https://awesome.re)
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://awesome.re"><img src="https://awesome.re/badge.svg" alt="Awesome" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
 
+# 📊 Awesome Accountant Practice Management
 
+> **Top Accountant Practice Management (Open-Source & SaaS)** 🌟 *Star this repository if you find it useful!* 🌟
 
-Top Accountant Practice Management (Opensource) 🌟 Star if you like it! 🌟
-
-
-
-A curated list of the best open-source accountant practice management software, recurring tax & bookkeeping workflow engines, time & capacity tracking tools, client portals, document management & e-signature suites, multi-client accounting platforms, and commercial SaaS practice management solutions.
-
-
-
-## Contents
-
-
-
-- [Open-Source Software](#open-source-software)
-
-  - [Practice Workflow, Recurring Tasks & Project Management](#practice-workflow-recurring-tasks--project-management)
-
-  - [Client Portals, Document Management & E-Signatures](#client-portals-document-management--e-signatures)
-
-  - [Time Tracking, Utilization & Engagement Billing](#time-tracking-utilization--engagement-billing)
-
-  - [Client CRM, Engagement Pipelines & Shared Inboxes](#client-crm-engagement-pipelines--shared-inboxes)
-
-  - [Multi-Client Accounting & Bookkeeping Suites](#multi-client-accounting--bookkeeping-suites)
-
-- [SaaS / Hosted Platforms](#saas--hosted-platforms)
-
-- [Contributing](#contributing)
-
-- [License](#license)
-
-
+A curated, SEO-friendly directory of the best **open-source accountant practice management software**, **recurring tax & bookkeeping workflow engines**, **time & capacity tracking tools**, **client portals**, **document management & e-signature suites**, **multi-client accounting platforms**, and **commercial SaaS practice management solutions** for CPAs, bookkeepers, and tax firms.
 
 ---
 
+## 📑 Contents
 
-
-## Open-Source Software
-
-
-
-### Practice Workflow, Recurring Tasks & Project Management
-
-
-
-* [Vikunja](https://vikunja.io) - Open-source, self-hosted task and project management platform with recurring task rules, Kanban boards, and Gantt charts for monthly bookkeeping closes and tax deadlines. ([Source Code](https://github.com))
-
-* [Plane](https://plane.so) - Open-source project and workflow tracking software with custom views, templates, and cycles for managing multi-client accounting and audit engagements. ([Source Code](https://github.com))
-
-* [OpenProject](https://openproject.org) - Enterprise open-source project management software supporting work packages, team capacity planning, time logging, and budgeting for CPA firms. ([Source Code](https://github.com))
-
-* [Taiga](https://taiga.io) - Open-source agile project management tool with customizable Kanban workflows, sprint/period planning, and task dependencies for accounting teams. ([Source Code](https://github.com))
-
-* [Leantime](https://leantime.io) - Open-source project and work management system featuring client portals, milestone tracking, and resource management for service firms. ([Source Code](https://github.com))
-
-* [Kanboard](https://kanboard.org) - Lightweight, open-source Kanban project management software with automated actions and swimlanes for tracking tax return preparation stages. ([Source Code](https://github.com))
-
-* [Focalboard](https://focalboard.com) - Self-hosted project management tool (Trello/Asana/Notion alternative) for standardizing firm SOPs, onboarding checklists, and filing pipelines. ([Source Code](https://github.com))
-
-* [Planka](https://planka.app) - Real-time open-source Kanban board application ideal for visual tax season tracking and staff assignment. ([Source Code](https://github.com))
-
-
-
-### Client Portals, Document Management & E-Signatures
-
-
-
-* [Paperless-ngx](https://paperless-ngx.com) - Community-supported open-source document management system that automatically OCRs, tags, categorizes, and archives client tax documents, receipts, and statements. ([Source Code](https://github.com))
-
-* [Nextcloud](https://nextcloud.com) - Self-hosted collaboration platform providing encrypted client folders, file-drop upload links, and audit trails for sensitive financial records. ([Source Code](https://github.com))
-
-* [Documenso](https://documenso.com) - Open-source DocuSign alternative for executing client engagement letters, IRS Form 8879 e-file authorizations, and advisory agreements. ([Source Code](https://github.com))
-
-* [DocuSeal](https://docuseal.co) - Open-source document signing and fillable web form platform ideal for digital client tax organizers and onboarding questionnaires. ([Source Code](https://github.com))
-
-* [Formbricks](https://formbricks.com) - Open-source survey and intake form builder for collecting structured annual tax questionnaires and client feedback. ([Source Code](https://github.com))
-
-* [OwnCloud](https://owncloud.com) - Open-source file sharing and client portal platform with granular role-based permissions and compliance logging. ([Source Code](https://github.com))
-
-* [Mayan EDMS](https://mayan-edms.com) - Free, open-source Electronic Document Management System with retention schedules, versioning, and workflow states for accounting records. ([Source Code](https://gitlab.com))
-
-
-
-### Time Tracking, Utilization & Engagement Billing
-
-
-
-* [Kimai](https://kimai.org) - Web-based multi-user time-tracking and billing software designed for professional service firms to track billable hours, staff utilization, and client budgets. ([Source Code](https://github.com))
-
-* [Invoice Ninja](https://invoiceninja.com) - Open-source invoicing, recurring retainer billing, proposal/quote acceptance, and client payment portal software. ([Source Code](https://github.com))
-
-* [Traggo](https://traggo.net) - Tag-based, self-hosted time tracking tool without rigid task hierarchies for quick staff time logging across client entities. ([Source Code](https://github.com))
-
-* [TimeTagger](https://timetagger.app) - Open-source, self-hosted time tracker with interactive timeline reporting to audit realization rates across tax and bookkeeping engagements. ([Source Code](https://github.com))
-
-* [SolidInvoice](https://solidinvoice.co) - Simple, open-source invoicing and recurring client billing application built on Symfony. ([Source Code](https://github.com))
-
-* [Crater](https://craterapp.com) - Open-source invoicing, estimates, and expense tracking platform for accounting practices and independent bookkeepers. ([Source Code](https://github.com))
-
-
-
-### Client CRM, Engagement Pipelines & Shared Inboxes
-
-
-
-* [Twenty](https://twenty.com) - Modern, open-source CRM built with TypeScript and React for managing accounting firm clients, entity structures, key tax contacts, and advisory deals. ([Source Code](https://github.com))
-
-* [EspoCRM](https://espocrm.com) - Fast, lightweight open-source CRM with custom entity builders for tracking client fiscal year-ends, filing deadlines, and assigned partners. ([Source Code](https://github.com))
-
-* [SuiteCRM](https://suitecrm.com) - Enterprise open-source CRM offering client account hierarchies, service contracts, document storage, and automated email reminders. ([Source Code](https://github.com))
-
-* [Chatwoot](https://chatwoot.com) - Open-source shared inbox and customer engagement suite for routing client emails and messages across accounting team members. ([Source Code](https://github.com))
-
-* [FreeScout](https://freescout.net) - Lightweight, self-hosted PHP shared inbox and helpdesk for managing client support requests without losing email threads. ([Source Code](https://github.com))
-
-* [Zammad](https://zammad.org) - Open-source helpdesk and shared inbox platform with organization grouping and SLA tracking for accounting client inquiries. ([Source Code](https://github.com))
-
-
-
-### Multi-Client Accounting & Bookkeeping Suites
-
-
-
-* [Akaunting](https://akaunting.com) - Free, open-source online accounting software supporting multi-company switching, client portals, and advisor permissions. ([Source Code](https://github.com))
-
-* [Odoo Accounting & Project](https://odoo.com) - Integrated open-source ERP combining multi-company accounting, timesheets, project workflows, and client portals in one platform. ([Source Code](https://github.com))
-
-* [ERPNext](https://erpnext.com) - Full-featured open-source ERP supporting multi-entity accounting, project task templates, timesheets, and CRM. ([Source Code](https://github.com))
-
-* [BigCapital](https://bigcapital.ly) - Modern open-source core accounting and financial reporting application built for accountants and bookkeepers. ([Source Code](https://github.com))
-
-* [LedgerSMB](https://ledgersmb.org) - Open-source PostgreSQL-backed double-entry accounting and ERP system with multi-company schemas and audit controls. ([Source Code](https://github.com))
-
-* [Dolibarr](https://dolibarr.org) - Open-source ERP & CRM suite featuring client management, proposals, projects, time tracking, and double-entry accounting. ([Source Code](https://github.com))
-
-
+- [🛠️ Open-Source Software](#️-open-source-software)
+  - [⚙️ Practice Workflow, Recurring Tasks & Project Management](#️-practice-workflow-recurring-tasks--project-management)
+  - [📁 Client Portals, Document Management & E-Signatures](#-client-portals-document-management--e-signatures)
+  - [⏱️ Time Tracking, Utilization & Engagement Billing](#️-time-tracking-utilization--engagement-billing)
+  - [💬 Client CRM, Engagement Pipelines & Shared Inboxes](#-client-crm-engagement-pipelines--shared-inboxes)
+  - [📚 Multi-Client Accounting & Bookkeeping Suites](#-multi-client-accounting--bookkeeping-suites)
+- [📈 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS / Hosted Platforms](#️-saas--hosted-platforms)
+- [⭐ Star History](#-star-history)
+- [☕ Support](#-support)
 
 ---
 
+## 🛠️ Open-Source Software
 
+### ⚙️ Practice Workflow, Recurring Tasks & Project Management
 
-## SaaS / Hosted Platforms
+* **[n8n](https://n8n.io)** [![GitHub stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers) - Fair-code/open-source workflow automation platform for connecting accounting software, client intake forms, tax deadline reminders, and AI document processing. ([Source Code](https://github.com/n8n-io/n8n))
+* **[Plane](https://plane.so)** [![GitHub stars](https://img.shields.io/github/stars/makeplane/plane?style=social&color=white)](https://github.com/makeplane/plane/stargazers) - Open-source project and workflow tracking software with custom views, templates, and cycles for managing multi-client accounting and audit engagements. ([Source Code](https://github.com/makeplane/plane))
+* **[Focalboard](https://focalboard.com)** [![GitHub stars](https://img.shields.io/github/stars/mattermost/focalboard?style=social&color=white)](https://github.com/mattermost/focalboard/stargazers) - Self-hosted project management tool (Trello/Asana/Notion alternative) for standardizing firm SOPs, onboarding checklists, and filing pipelines. ([Source Code](https://github.com/mattermost/focalboard))
+* **[OpenProject](https://openproject.org)** [![GitHub stars](https://img.shields.io/github/stars/opf/openproject?style=social&color=white)](https://github.com/opf/openproject/stargazers) - Enterprise open-source project management software supporting work packages, team capacity planning, time logging, and budgeting for CPA firms. ([Source Code](https://github.com/opf/openproject))
+* **[Planka](https://planka.app)** [![GitHub stars](https://img.shields.io/github/stars/plankanban/planka?style=social&color=white)](https://github.com/plankanban/planka/stargazers) - Real-time open-source Kanban board application ideal for visual tax season tracking and staff assignment. ([Source Code](https://github.com/plankanban/planka))
+* **[Leantime](https://leantime.io)** [![GitHub stars](https://img.shields.io/github/stars/Leantime/leantime?style=social&color=white)](https://github.com/Leantime/leantime/stargazers) - Open-source project and work management system featuring client portals, milestone tracking, and resource management for service firms. ([Source Code](https://github.com/Leantime/leantime))
+* **[Kanboard](https://kanboard.org)** [![GitHub stars](https://img.shields.io/github/stars/kanboard/kanboard?style=social&color=white)](https://github.com/kanboard/kanboard/stargazers) - Lightweight, open-source Kanban project management software with automated actions and swimlanes for tracking tax return preparation stages. ([Source Code](https://github.com/kanboard/kanboard))
+* **[Vikunja](https://vikunja.io)** [![GitHub stars](https://img.shields.io/github/stars/go-vikunja/vikunja?style=social&color=white)](https://github.com/go-vikunja/vikunja/stargazers) - Open-source, self-hosted task and project management platform with recurring task rules, Kanban boards, and Gantt charts for monthly bookkeeping closes and tax deadlines. ([Source Code](https://github.com/go-vikunja/vikunja))
+* **[Taiga](https://taiga.io)** [![GitHub stars](https://img.shields.io/github/stars/taigaio/taiga-back?style=social&color=white)](https://github.com/taigaio/taiga-back/stargazers) - Open-source agile project management tool with customizable Kanban workflows, sprint/period planning, and task dependencies for accounting teams. ([Source Code](https://github.com/taigaio/taiga-back))
 
+### 📁 Client Portals, Document Management & E-Signatures
 
+* **[Stirling-PDF](https://stirlingpdf.com)** [![GitHub stars](https://img.shields.io/github/stars/Stirling-Tools/Stirling-PDF?style=social&color=white)](https://github.com/Stirling-Tools/Stirling-PDF/stargazers) - Locally hosted, open-source PDF manipulation suite for merging, splitting, redacting, OCRing, and signing client tax returns and financial statements. ([Source Code](https://github.com/Stirling-Tools/Stirling-PDF))
+* **[Paperless-ngx](https://paperless-ngx.com)** [![GitHub stars](https://img.shields.io/github/stars/paperless-ngx/paperless-ngx?style=social&color=white)](https://github.com/paperless-ngx/paperless-ngx/stargazers) - Community-supported open-source document management system that automatically OCRs, tags, categorizes, and archives client tax documents, receipts, and statements. ([Source Code](https://github.com/paperless-ngx/paperless-ngx))
+* **[Nextcloud](https://nextcloud.com)** [![GitHub stars](https://img.shields.io/github/stars/nextcloud/server?style=social&color=white)](https://github.com/nextcloud/server/stargazers) - Self-hosted collaboration platform providing encrypted client folders, file-drop upload links, and audit trails for sensitive financial records. ([Source Code](https://github.com/nextcloud/server))
+* **[DocuSeal](https://docuseal.co)** [![GitHub stars](https://img.shields.io/github/stars/docusealco/docuseal?style=social&color=white)](https://github.com/docusealco/docuseal/stargazers) - Open-source document signing and fillable web form platform ideal for digital client tax organizers and onboarding questionnaires. ([Source Code](https://github.com/docusealco/docuseal))
+* **[Documenso](https://documenso.com)** [![GitHub stars](https://img.shields.io/github/stars/documenso/documenso?style=social&color=white)](https://github.com/documenso/documenso/stargazers) - Open-source DocuSign alternative for executing client engagement letters, IRS Form 8879 e-file authorizations, and advisory agreements. ([Source Code](https://github.com/documenso/documenso))
+* **[Formbricks](https://formbricks.com)** [![GitHub stars](https://img.shields.io/github/stars/formbricks/formbricks?style=social&color=white)](https://github.com/formbricks/formbricks/stargazers) - Open-source survey and intake form builder for collecting structured annual tax questionnaires and client feedback. ([Source Code](https://github.com/formbricks/formbricks))
+* **[OwnCloud](https://owncloud.com)** [![GitHub stars](https://img.shields.io/github/stars/owncloud/core?style=social&color=white)](https://github.com/owncloud/core/stargazers) - Open-source file sharing and client portal platform with granular role-based permissions and compliance logging. ([Source Code](https://github.com/owncloud/core))
+* **[Mayan EDMS](https://mayan-edms.com)** - Free, open-source Electronic Document Management System with retention schedules, versioning, and workflow states for accounting records. ([Source Code](https://gitlab.com/mayan-edms/mayan-edms))
 
-* [Karbon](https://karbonhq.com) - Collaborative practice management platform built for accounting firms combining shared email triage, automated workflows, capacity planning, and billing.
+### ⏱️ Time Tracking, Utilization & Engagement Billing
 
-* [Canopy](https://getcanopy.com) - Cloud accounting practice management suite featuring client portals, document management, transcript/tax resolution tools, workflow automation, and time & billing.
+* **[Invoice Ninja](https://invoiceninja.com)** [![GitHub stars](https://img.shields.io/github/stars/invoiceninja/invoiceninja?style=social&color=white)](https://github.com/invoiceninja/invoiceninja/stargazers) - Open-source invoicing, recurring retainer billing, proposal/quote acceptance, and client payment portal software. ([Source Code](https://github.com/invoiceninja/invoiceninja))
+* **[Crater](https://craterapp.com)** [![GitHub stars](https://img.shields.io/github/stars/crater-invoice/crater?style=social&color=white)](https://github.com/crater-invoice/crater/stargazers) - Open-source invoicing, estimates, and expense tracking platform for accounting practices and independent bookkeepers. ([Source Code](https://github.com/crater-invoice/crater))
+* **[Kimai](https://kimai.org)** [![GitHub stars](https://img.shields.io/github/stars/kimai/kimai?style=social&color=white)](https://github.com/kimai/kimai/stargazers) - Web-based multi-user time-tracking and billing software designed for professional service firms to track billable hours, staff utilization, and client budgets. ([Source Code](https://github.com/kimai/kimai))
+* **[TimeTagger](https://timetagger.app)** [![GitHub stars](https://img.shields.io/github/stars/almarklein/timetagger?style=social&color=white)](https://github.com/almarklein/timetagger/stargazers) - Open-source, self-hosted time tracker with interactive timeline reporting to audit realization rates across tax and bookkeeping engagements. ([Source Code](https://github.com/almarklein/timetagger))
+* **[Traggo](https://traggo.net)** [![GitHub stars](https://img.shields.io/github/stars/traggo/server?style=social&color=white)](https://github.com/traggo/server/stargazers) - Tag-based, self-hosted time tracking tool without rigid task hierarchies for quick staff time logging across client entities. ([Source Code](https://github.com/traggo/server))
+* **[SolidInvoice](https://solidinvoice.co)** [![GitHub stars](https://img.shields.io/github/stars/SolidInvoice/SolidInvoice?style=social&color=white)](https://github.com/SolidInvoice/SolidInvoice/stargazers) - Simple, open-source invoicing and recurring client billing application built on Symfony. ([Source Code](https://github.com/SolidInvoice/SolidInvoice))
 
-* [TaxDome](https://taxdome.com) - All-in-one practice management platform for tax preparers, bookkeepers, and CPAs with automated pipelines, CRM, e-signatures, invoicing, and mobile client apps.
+### 💬 Client CRM, Engagement Pipelines & Shared Inboxes
 
-* [Financial Cents](https://financial-cents.com) - Cloud accounting workflow and practice management platform designed for bookkeeping and tax firms to track recurring deadlines, client tasks, and capacity.
+* **[Twenty](https://twenty.com)** [![GitHub stars](https://img.shields.io/github/stars/twentyhq/twenty?style=social&color=white)](https://github.com/twentyhq/twenty/stargazers) - Modern, open-source CRM built with TypeScript and React for managing accounting firm clients, entity structures, key tax contacts, and advisory deals. ([Source Code](https://github.com/twentyhq/twenty))
+* **[Chatwoot](https://chatwoot.com)** [![GitHub stars](https://img.shields.io/github/stars/chatwoot/chatwoot?style=social&color=white)](https://github.com/chatwoot/chatwoot/stargazers) - Open-source shared inbox and customer engagement suite for routing client emails and messages across accounting team members. ([Source Code](https://github.com/chatwoot/chatwoot))
+* **[Zammad](https://zammad.org)** [![GitHub stars](https://img.shields.io/github/stars/zammad/zammad?style=social&color=white)](https://github.com/zammad/zammad/stargazers) - Open-source helpdesk and shared inbox platform with organization grouping and SLA tracking for accounting client inquiries. ([Source Code](https://github.com/zammad/zammad))
+* **[SuiteCRM](https://suitecrm.com)** [![GitHub stars](https://img.shields.io/github/stars/salesagility/SuiteCRM?style=social&color=white)](https://github.com/salesagility/SuiteCRM/stargazers) - Enterprise open-source CRM offering client account hierarchies, service contracts, document storage, and automated email reminders. ([Source Code](https://github.com/salesagility/SuiteCRM))
+* **[FreeScout](https://freescout.net)** [![GitHub stars](https://img.shields.io/github/stars/freescout-helpdesk/freescout?style=social&color=white)](https://github.com/freescout-helpdesk/freescout/stargazers) - Lightweight, self-hosted PHP shared inbox and helpdesk for managing client support requests without losing email threads. ([Source Code](https://github.com/freescout-helpdesk/freescout))
+* **[erxes](https://erxes.io)** [![GitHub stars](https://img.shields.io/github/stars/erxes/erxes?style=social&color=white)](https://github.com/erxes/erxes/stargazers) - Open-source experience operating system combining CRM, shared team inbox, and client engagement pipelines for service practices. ([Source Code](https://github.com/erxes/erxes))
+* **[EspoCRM](https://espocrm.com)** [![GitHub stars](https://img.shields.io/github/stars/espocrm/espocrm?style=social&color=white)](https://github.com/espocrm/espocrm/stargazers) - Fast, lightweight open-source CRM with custom entity builders for tracking client fiscal year-ends, filing deadlines, and assigned partners. ([Source Code](https://github.com/espocrm/espocrm))
+
+### 📚 Multi-Client Accounting & Bookkeeping Suites
+
+* **[Odoo Accounting & Project](https://odoo.com)** [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers) - Integrated open-source ERP combining multi-company accounting, timesheets, project workflows, and client portals in one platform. ([Source Code](https://github.com/odoo/odoo))
+* **[ERPNext](https://erpnext.com)** [![GitHub stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers) - Full-featured open-source ERP supporting multi-entity accounting, project task templates, timesheets, and CRM. ([Source Code](https://github.com/frappe/erpnext))
+* **[Actual Budget](https://actualbudget.org)** [![GitHub stars](https://img.shields.io/github/stars/actualbudget/actual?style=social&color=white)](https://github.com/actualbudget/actual/stargazers) - Local-first, open-source personal and small-business cash-flow & envelope budgeting tool for advisory and fractional CFO engagements. ([Source Code](https://github.com/actualbudget/actual))
+* **[Akaunting](https://akaunting.com)** [![GitHub stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers) - Free, open-source online accounting software supporting multi-company switching, client portals, and advisor permissions. ([Source Code](https://github.com/akaunting/akaunting))
+* **[Dolibarr](https://dolibarr.org)** [![GitHub stars](https://img.shields.io/github/stars/Dolibarr/dolibarr?style=social&color=white)](https://github.com/Dolibarr/dolibarr/stargazers) - Open-source ERP & CRM suite featuring client management, proposals, projects, time tracking, and double-entry accounting. ([Source Code](https://github.com/Dolibarr/dolibarr))
+* **[BigCapital](https://bigcapital.ly)** [![GitHub stars](https://img.shields.io/github/stars/bigcapitalhq/bigcapital?style=social&color=white)](https://github.com/bigcapitalhq/bigcapital/stargazers) - Modern open-source core accounting and financial reporting application built for accountants and bookkeepers. ([Source Code](https://github.com/bigcapitalhq/bigcapital))
+* **[LedgerSMB](https://ledgersmb.org)** [![GitHub stars](https://img.shields.io/github/stars/ledgersmb/LedgerSMB?style=social&color=white)](https://github.com/ledgersmb/LedgerSMB/stargazers) - Open-source PostgreSQL-backed double-entry accounting and ERP system with multi-company schemas and audit controls. ([Source Code](https://github.com/ledgersmb/LedgerSMB))
+
+---
+
+## 📈 Sector Overview & Market Dynamics
+
+The global **Accounting Practice Management Software** market is estimated at **$1.8 billion to $1.9 billion**, projected to grow at a **6.5% to 13%+ CAGR** toward **$3.2B–$4.6B** over the next decade as CPA and bookkeeping firms automate workflows amid talent shortages. The sector is **moderately to highly fragmented**—no single vendor holds a winner-take-all monopoly, with agile vertical SaaS platforms competing alongside legacy enterprise suites.
+
+---
+
+## ☁️ SaaS / Hosted Platforms
+
+| Platform | Description | Starting Price | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Canopy](https://getcanopy.com)** | Cloud accounting practice management suite featuring client portals, document management, tax resolution tools, workflow automation, and time & billing. | **$74/user/month** (billed annually, Standard Plan) | No free tier; guided free trial/demo via sales consultation | **~$63M valuation** ($253M+ total funding raised) |
+| **[Karbon](https://karbonhq.com)** | Collaborative practice management platform built for accounting firms combining shared email triage, automated workflows, capacity planning, and billing. | **$59/user/month** (billed annually, Team Plan) | No self-serve free tier or trial; guided product tour & custom demo only | **~$50M+ Series A valuation** ($76M–$92M total funding raised) |
+| **[TaxDome](https://taxdome.com)** | All-in-one practice management platform for tax preparers, bookkeepers, and CPAs with automated pipelines, CRM, e-signatures, invoicing, and mobile client apps. | **$1,500/year** (up to 150 active clients & 20 team seats) | No self-serve free trial; live personalized sales demo only | **~$5M+ early funding** (privately held; tens of thousands of firms) |
+| **[Financial Cents](https://financial-cents.com)** | Cloud accounting workflow and practice management platform designed for bookkeeping and tax firms to track recurring deadlines, client tasks, and capacity. | **$19/month** (billed annually, Solo Plan) | **14-day full-featured free trial** (no credit card required) | **~$4.1M est. annual revenue** (privately held) |
+
+---
+
+## ⭐ Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Accountant-Practice-Management&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Accountant-Practice-Management&type=date&legend=top-left)
+
+---
+
+## ☕ Support
+
+Thank you for visiting **Awesome Accountant Practice Management**! 🙏 If you found this curated list helpful, please consider:
+- ⭐ **Starring** this repository
+- 🍴 **Forking** and contributing new tools
+- 📢 **Sharing** it with fellow accountants, bookkeepers, and developers
+
+If you'd like to support my open-source work, you can buy me a coffee via my **[GitHub Sponsors Dashboard](https://github.com/sponsors/ishandutta2007)** ☕💖.
