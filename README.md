@@ -27,7 +27,7 @@ A curated, SEO-friendly directory of the best **open-source accountant practice 
   - [📚 Multi-Client Accounting & Bookkeeping Suites](#-multi-client-accounting--bookkeeping-suites)
 - [📈 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
 - [☁️ SaaS / Hosted Platforms](#️-saas--hosted-platforms)
-- [⭐ Star History](#-star-history)
+- [📈 Star History](#-star-history)
 - [☕ Support](#-support)
 
 ---
@@ -105,7 +105,7 @@ The global **Accounting Practice Management Software** market is estimated at **
 
 ---
 
-## ⭐ Star History
+## 📈 Star History
 
 [![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Accountant-Practice-Management&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Accountant-Practice-Management&type=date&legend=top-left)
 
