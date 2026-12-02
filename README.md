@@ -30,6 +30,64 @@ A curated, SEO-friendly directory of the best **open-source accountant practice 
 - [📈 Star History](#-star-history)
 - [☕ Support](#-support)
 
+
+---
+
+## 📈 Sector Overview & Market Dynamics
+
+The global **Accounting Practice Management Software** market is estimated at **$1.8 billion to $1.9 billion**, projected to grow at a **6.5% to 13%+ CAGR** toward **$3.2B–$4.6B** over the next decade as CPA and bookkeeping firms automate workflows amid talent shortages. The sector is **moderately to highly fragmented**—no single vendor holds a winner-take-all monopoly, with agile vertical SaaS platforms competing alongside legacy enterprise suites.
+
+---
+
+## ☁️ SaaS / Hosted Platforms
+
+| Platform | Description | Starting Price | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Canopy](https://getcanopy.com)** | Cloud accounting practice management suite featuring client portals, document management, tax resolution tools, workflow automation, and time & billing. | **$74/user/month** (billed annually, Standard Plan) | No free tier; guided free trial/demo via sales consultation | **~$63M valuation** ($253M+ total funding raised) |
+| **[Karbon](https://karbonhq.com)** | Collaborative practice management platform built for accounting firms combining shared email triage, automated workflows, capacity planning, and billing. | **$59/user/month** (billed annually, Team Plan) | No self-serve free tier or trial; guided product tour & custom demo only | **~$50M+ Series A valuation** ($76M–$92M total funding raised) |
+| **[TaxDome](https://taxdome.com)** | All-in-one practice management platform for tax preparers, bookkeepers, and CPAs with automated pipelines, CRM, e-signatures, invoicing, and mobile client apps. | **$1,500/year** (up to 150 active clients & 20 team seats) | No self-serve free trial; live personalized sales demo only | **~$5M+ early funding** (privately held; tens of thousands of firms) |
+| **[Financial Cents](https://financial-cents.com)** | Cloud accounting workflow and practice management platform designed for bookkeeping and tax firms to track recurring deadlines, client tasks, and capacity. | **$19/month** (billed annually, Solo Plan) | **14-day full-featured free trial** (no credit card required) | **~$4.1M est. annual revenue** (privately held) |
+
+* [ADP Health Compliance](https://adp.com) - Integrated payroll, benefits, and ACA compliance solution automating monthly workforce eligibility monitoring, affordability alerts, and IRS reporting.
+
+* [Tango Health (Benefitfocus)](https://benefitfocus.com) - Full-service ACA compliance software and managed service offering automated data aggregation, line-code generation, and IRS penalty resolution.
+
+* [Benefitfocus ACA Compliance](https://benefitfocus.com) - Cloud benefits administration platform featuring integrated ACA eligibility tracking, measurement period alerts, and 1094-C/1095-C e-filing.
+
+* [Equifax Workforce Solutions (ACA Management)](https://equifax.com) - Enterprise compliance platform integrating payroll, HR, and benefits data to manage ACA eligibility, affordability safe harbors, and IRS filings.
+
+* [SyncStream](https://syncstream.io) - Cloud-based ACA compliance and workforce reporting platform automating employee measurement periods, 1095-C generation, and state individual mandate filings.
+
+* [Trusaic](https://trusaic.com) - Dedicated ACA compliance and regulatory reporting platform providing monthly workforce monitoring, IRS Letter 226J penalty mitigation, and AIR e-filing.
+
+* [Integrity Data (ACA Compliance Solution)](https://integrity-data.com) - Comprehensive ACA tracking and reporting suite integrating with Microsoft Dynamics and standalone payroll systems for year-round compliance.
+
+* [Greenshades](https://greenshades.com) - Payroll and tax compliance platform supporting year-end 1094-C/1095-C preparation, employee self-service portal delivery, and federal/state e-filing.
+
+* [BoomTax](https://boomtax.com) - Cloud tax compliance platform for importing spreadsheet or payroll data to generate, distribute, and e-file Forms 1095-B and 1095-C with TIN matching.
+
+* [Sovos ACA Compliance](https://sovos.com) - Enterprise regulatory tax reporting software handling federal IRS AIR transmissions and state-level healthcare mandate reporting (CA, NJ, MA, RI, DC).
+
+* [ADP Health Compliance](https://adp.com) - Integrated payroll, benefits, and ACA compliance solution automating monthly workforce eligibility monitoring, affordability alerts, and IRS reporting.
+
+* [Tango Health (Benefitfocus)](https://benefitfocus.com) - Full-service ACA compliance software and managed service offering automated data aggregation, line-code generation, and IRS penalty resolution.
+
+* [Benefitfocus ACA Compliance](https://benefitfocus.com) - Cloud benefits administration platform featuring integrated ACA eligibility tracking, measurement period alerts, and 1094-C/1095-C e-filing.
+
+* [Equifax Workforce Solutions (ACA Management)](https://equifax.com) - Enterprise compliance platform integrating payroll, HR, and benefits data to manage ACA eligibility, affordability safe harbors, and IRS filings.
+
+* [SyncStream](https://syncstream.io) - Cloud-based ACA compliance and workforce reporting platform automating employee measurement periods, 1095-C generation, and state individual mandate filings.
+
+* [Trusaic](https://trusaic.com) - Dedicated ACA compliance and regulatory reporting platform providing monthly workforce monitoring, IRS Letter 226J penalty mitigation, and AIR e-filing.
+
+* [Integrity Data (ACA Compliance Solution)](https://integrity-data.com) - Comprehensive ACA tracking and reporting suite integrating with Microsoft Dynamics and standalone payroll systems for year-round compliance.
+
+* [Greenshades](https://greenshades.com) - Payroll and tax compliance platform supporting year-end 1094-C/1095-C preparation, employee self-service portal delivery, and federal/state e-filing.
+
+* [BoomTax](https://boomtax.com) - Cloud tax compliance platform for importing spreadsheet or payroll data to generate, distribute, and e-file Forms 1095-B and 1095-C with TIN matching.
+
+* [Sovos ACA Compliance](https://sovos.com) - Enterprise regulatory tax reporting software handling federal IRS AIR transmissions and state-level healthcare mandate reporting (CA, NJ, MA, RI, DC).
+
 ---
 
 ## 🛠️ Open-Source Software
@@ -85,85 +143,6 @@ A curated, SEO-friendly directory of the best **open-source accountant practice 
 * **[Dolibarr](https://dolibarr.org)** [![GitHub_Stars](https://img.shields.io/github/stars/Dolibarr/dolibarr?style=social&color=white)](https://github.com/Dolibarr/dolibarr/stargazers) - Open-source ERP & CRM suite featuring client management, proposals, projects, time tracking, and double-entry accounting. ([Source Code](https://github.com/Dolibarr/dolibarr))
 * **[BigCapital](https://bigcapital.ly)** [![GitHub_Stars](https://img.shields.io/github/stars/bigcapitalhq/bigcapital?style=social&color=white)](https://github.com/bigcapitalhq/bigcapital/stargazers) - Modern open-source core accounting and financial reporting application built for accountants and bookkeepers. ([Source Code](https://github.com/bigcapitalhq/bigcapital))
 * **[LedgerSMB](https://ledgersmb.org)** [![GitHub_Stars](https://img.shields.io/github/stars/ledgersmb/LedgerSMB?style=social&color=white)](https://github.com/ledgersmb/LedgerSMB/stargazers) - Open-source PostgreSQL-backed double-entry accounting and ERP system with multi-company schemas and audit controls. ([Source Code](https://github.com/ledgersmb/LedgerSMB))
-
----
-
-## 📈 Sector Overview & Market Dynamics
-
-The global **Accounting Practice Management Software** market is estimated at **$1.8 billion to $1.9 billion**, projected to grow at a **6.5% to 13%+ CAGR** toward **$3.2B–$4.6B** over the next decade as CPA and bookkeeping firms automate workflows amid talent shortages. The sector is **moderately to highly fragmented**—no single vendor holds a winner-take-all monopoly, with agile vertical SaaS platforms competing alongside legacy enterprise suites.
-
----
-
-## ☁️ SaaS / Hosted Platforms
-
-| Platform | Description | Starting Price | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
-| :--- | :--- | :--- | :--- | :--- |
-| **[Canopy](https://getcanopy.com)** | Cloud accounting practice management suite featuring client portals, document management, tax resolution tools, workflow automation, and time & billing. | **$74/user/month** (billed annually, Standard Plan) | No free tier; guided free trial/demo via sales consultation | **~$63M valuation** ($253M+ total funding raised) |
-| **[Karbon](https://karbonhq.com)** | Collaborative practice management platform built for accounting firms combining shared email triage, automated workflows, capacity planning, and billing. | **$59/user/month** (billed annually, Team Plan) | No self-serve free tier or trial; guided product tour & custom demo only | **~$50M+ Series A valuation** ($76M–$92M total funding raised) |
-| **[TaxDome](https://taxdome.com)** | All-in-one practice management platform for tax preparers, bookkeepers, and CPAs with automated pipelines, CRM, e-signatures, invoicing, and mobile client apps. | **$1,500/year** (up to 150 active clients & 20 team seats) | No self-serve free trial; live personalized sales demo only | **~$5M+ early funding** (privately held; tens of thousands of firms) |
-| **[Financial Cents](https://financial-cents.com)** | Cloud accounting workflow and practice management platform designed for bookkeeping and tax firms to track recurring deadlines, client tasks, and capacity. | **$19/month** (billed annually, Solo Plan) | **14-day full-featured free trial** (no credit card required) | **~$4.1M est. annual revenue** (privately held) |
-
----
-
-## 📈 Star History
-
-[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Accountant-Practice-Management&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Accountant-Practice-Management&type=date&legend=top-left)
-
----
-
-## ☕ Support
-
-Thank you for visiting **Awesome Accountant Practice Management**! 🙏 If you found this curated list helpful, please consider:
-- ⭐ **Starring** this repository
-- 🍴 **Forking** and contributing new tools
-- 📢 **Sharing** it with fellow accountants, bookkeepers, and developers
-
-If you'd like to support my open-source work, you can buy me a coffee via my **[GitHub Sponsors Dashboard](https://github.com/sponsors/ishandutta2007)** ☕💖.
-# Awesome-Accountant-Practice-Management
-
-# Awesome-Accountant-Practice-Management
-
-# Awesome ACA & Healthcare Compliance [![Awesome](https://awesome.re)](https://awesome.re)
-
-
-
-Top ACA Healthcare Compliance (Opensource) 🌟 Star if you like it! 🌟
-
-
-
-A curated list of the best open-source Affordable Care Act (ACA) & healthcare compliance software, HRIS & payroll benefits administration suites, healthcare data interoperability (FHIR/HL7) standards, IRS Form 1094-C/1095-C automation libraries, policy microsimulation engines, and commercial SaaS/hosted compliance platforms.
-
-
-
-## Contents
-
-
-
-- [Open-Source Software](#open-source-software)
-
-  - [Full-Featured HRIS, ERP & Payroll with Benefits & Hours Tracking](#full-featured-hris-erp--payroll-with-benefits--hours-tracking)
-
-  - [Healthcare Data Interoperability, Claims & Compliance Engines](#healthcare-data-interoperability-claims--compliance-engines)
-
-  - [IRS Form 1094-C / 1095-C PDF, XML & E-File Libraries](#irs-form-1094-c--1095-c-pdf-xml--e-file-libraries)
-
-  - [ACA Eligibility, Subsidy & Healthcare Policy Simulation Engines](#aca-eligibility-subsidy--healthcare-policy-simulation-engines)
-
-  - [Employee Time & Hours-of-Service Tracking Tools](#employee-time--hours-of-service-tracking-tools)
-
-- [SaaS / Hosted Platforms](#saas--hosted-platforms)
-
-- [Contributing](#contributing)
-
-- [License](#license)
-
-
-
----
-
-
-
-## Open-Source Software
 
 
 
@@ -253,48 +232,19 @@ A curated list of the best open-source Affordable Care Act (ACA) & healthcare co
 
 ---
 
+## 📈 Star History
 
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Accountant-Practice-Management&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Accountant-Practice-Management&type=date&legend=top-left)
 
-## SaaS / Hosted Platforms
+---
 
+## ☕ Support
 
+Thank you for visiting **Awesome Accountant Practice Management**! 🙏 If you found this curated list helpful, please consider:
+- ⭐ **Starring** this repository
+- 🍴 **Forking** and contributing new tools
+- 📢 **Sharing** it with fellow accountants, bookkeepers, and developers
 
-* [ADP Health Compliance](https://adp.com) - Integrated payroll, benefits, and ACA compliance solution automating monthly workforce eligibility monitoring, affordability alerts, and IRS reporting.
+If you'd like to support my open-source work, you can buy me a coffee via my **[GitHub Sponsors Dashboard](https://github.com/sponsors/ishandutta2007)** ☕💖.
+# Awesome-Accountant-Practice-Management
 
-* [Tango Health (Benefitfocus)](https://benefitfocus.com) - Full-service ACA compliance software and managed service offering automated data aggregation, line-code generation, and IRS penalty resolution.
-
-* [Benefitfocus ACA Compliance](https://benefitfocus.com) - Cloud benefits administration platform featuring integrated ACA eligibility tracking, measurement period alerts, and 1094-C/1095-C e-filing.
-
-* [Equifax Workforce Solutions (ACA Management)](https://equifax.com) - Enterprise compliance platform integrating payroll, HR, and benefits data to manage ACA eligibility, affordability safe harbors, and IRS filings.
-
-* [SyncStream](https://syncstream.io) - Cloud-based ACA compliance and workforce reporting platform automating employee measurement periods, 1095-C generation, and state individual mandate filings.
-
-* [Trusaic](https://trusaic.com) - Dedicated ACA compliance and regulatory reporting platform providing monthly workforce monitoring, IRS Letter 226J penalty mitigation, and AIR e-filing.
-
-* [Integrity Data (ACA Compliance Solution)](https://integrity-data.com) - Comprehensive ACA tracking and reporting suite integrating with Microsoft Dynamics and standalone payroll systems for year-round compliance.
-
-* [Greenshades](https://greenshades.com) - Payroll and tax compliance platform supporting year-end 1094-C/1095-C preparation, employee self-service portal delivery, and federal/state e-filing.
-
-* [BoomTax](https://boomtax.com) - Cloud tax compliance platform for importing spreadsheet or payroll data to generate, distribute, and e-file Forms 1095-B and 1095-C with TIN matching.
-
-* [Sovos ACA Compliance](https://sovos.com) - Enterprise regulatory tax reporting software handling federal IRS AIR transmissions and state-level healthcare mandate reporting (CA, NJ, MA, RI, DC).
-
-* [ADP Health Compliance](https://adp.com) - Integrated payroll, benefits, and ACA compliance solution automating monthly workforce eligibility monitoring, affordability alerts, and IRS reporting.
-
-* [Tango Health (Benefitfocus)](https://benefitfocus.com) - Full-service ACA compliance software and managed service offering automated data aggregation, line-code generation, and IRS penalty resolution.
-
-* [Benefitfocus ACA Compliance](https://benefitfocus.com) - Cloud benefits administration platform featuring integrated ACA eligibility tracking, measurement period alerts, and 1094-C/1095-C e-filing.
-
-* [Equifax Workforce Solutions (ACA Management)](https://equifax.com) - Enterprise compliance platform integrating payroll, HR, and benefits data to manage ACA eligibility, affordability safe harbors, and IRS filings.
-
-* [SyncStream](https://syncstream.io) - Cloud-based ACA compliance and workforce reporting platform automating employee measurement periods, 1095-C generation, and state individual mandate filings.
-
-* [Trusaic](https://trusaic.com) - Dedicated ACA compliance and regulatory reporting platform providing monthly workforce monitoring, IRS Letter 226J penalty mitigation, and AIR e-filing.
-
-* [Integrity Data (ACA Compliance Solution)](https://integrity-data.com) - Comprehensive ACA tracking and reporting suite integrating with Microsoft Dynamics and standalone payroll systems for year-round compliance.
-
-* [Greenshades](https://greenshades.com) - Payroll and tax compliance platform supporting year-end 1094-C/1095-C preparation, employee self-service portal delivery, and federal/state e-filing.
-
-* [BoomTax](https://boomtax.com) - Cloud tax compliance platform for importing spreadsheet or payroll data to generate, distribute, and e-file Forms 1095-B and 1095-C with TIN matching.
-
-* [Sovos ACA Compliance](https://sovos.com) - Enterprise regulatory tax reporting software handling federal IRS AIR transmissions and state-level healthcare mandate reporting (CA, NJ, MA, RI, DC).
