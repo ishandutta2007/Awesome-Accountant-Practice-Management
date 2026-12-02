@@ -278,3 +278,23 @@ A curated list of the best open-source Affordable Care Act (ACA) & healthcare co
 * [BoomTax](https://boomtax.com) - Cloud tax compliance platform for importing spreadsheet or payroll data to generate, distribute, and e-file Forms 1095-B and 1095-C with TIN matching.
 
 * [Sovos ACA Compliance](https://sovos.com) - Enterprise regulatory tax reporting software handling federal IRS AIR transmissions and state-level healthcare mandate reporting (CA, NJ, MA, RI, DC).
+
+* [ADP Health Compliance](https://adp.com) - Integrated payroll, benefits, and ACA compliance solution automating monthly workforce eligibility monitoring, affordability alerts, and IRS reporting.
+
+* [Tango Health (Benefitfocus)](https://benefitfocus.com) - Full-service ACA compliance software and managed service offering automated data aggregation, line-code generation, and IRS penalty resolution.
+
+* [Benefitfocus ACA Compliance](https://benefitfocus.com) - Cloud benefits administration platform featuring integrated ACA eligibility tracking, measurement period alerts, and 1094-C/1095-C e-filing.
+
+* [Equifax Workforce Solutions (ACA Management)](https://equifax.com) - Enterprise compliance platform integrating payroll, HR, and benefits data to manage ACA eligibility, affordability safe harbors, and IRS filings.
+
+* [SyncStream](https://syncstream.io) - Cloud-based ACA compliance and workforce reporting platform automating employee measurement periods, 1095-C generation, and state individual mandate filings.
+
+* [Trusaic](https://trusaic.com) - Dedicated ACA compliance and regulatory reporting platform providing monthly workforce monitoring, IRS Letter 226J penalty mitigation, and AIR e-filing.
+
+* [Integrity Data (ACA Compliance Solution)](https://integrity-data.com) - Comprehensive ACA tracking and reporting suite integrating with Microsoft Dynamics and standalone payroll systems for year-round compliance.
+
+* [Greenshades](https://greenshades.com) - Payroll and tax compliance platform supporting year-end 1094-C/1095-C preparation, employee self-service portal delivery, and federal/state e-filing.
+
+* [BoomTax](https://boomtax.com) - Cloud tax compliance platform for importing spreadsheet or payroll data to generate, distribute, and e-file Forms 1095-B and 1095-C with TIN matching.
+
+* [Sovos ACA Compliance](https://sovos.com) - Enterprise regulatory tax reporting software handling federal IRS AIR transmissions and state-level healthcare mandate reporting (CA, NJ, MA, RI, DC).
